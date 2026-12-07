@@ -3227,6 +3227,35 @@ body.dark .modal-link-btn {
     min-width: 140px;
 }
 
+/* Sites regroupés par catégorie */
+.sites-groups {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-lg);
+    width: 100%;
+}
+.sites-group-title {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 var(--spacing-sm);
+    padding-bottom: 6px;
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    color: var(--color-primary);
+    border-bottom: 1px solid var(--border-color, rgba(209,36,126,0.2));
+}
+.sites-group-count {
+    font-size: 0.7rem;
+    font-weight: 600;
+    padding: 1px 8px;
+    border-radius: 999px;
+    background: rgba(209,36,126,0.12);
+    color: var(--color-primary);
+}
+
 .modal-cta {
     text-align: center;
     padding: var(--spacing-xl);
