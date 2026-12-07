@@ -1637,22 +1637,34 @@ echo "============================================================"
             pdf: null,
             photos: [],
             sites: [
-                { name: 'Admin Réseau — NetAcademy ', url: 'https://tudertshr.github.io/ADMINISTRATEUR/' },
-                { name: 'SOC — Zabbix Mastery : Guide Complet (7 modules, 20 checkpoints)', url: 'https://tudertshr.github.io/ZABBIX/' },
-                { name: 'HA — Cluster Linux ', url: 'https://tudertshr.github.io/HA-CLUSTER--linux-/' },
+                // Chaque site a un « group » : le modal les affiche regroupés sous un sous-titre.
+                // Pour ajouter un site : copier une ligne, choisir le group, c'est tout.
 
-                { name: 'Boutique — BougieSite ', url: 'https://boo-gie.github.io/web/' },
+                // ── Administration & Réseau ──
+                { group: 'Administration & Réseau', name: 'Admin Réseau — NetAcademy', url: 'https://tudertshr.github.io/ADMINISTRATEUR/' },
+                { group: 'Administration & Réseau', name: 'Cours — Administration (ADMIN)', url: 'https://tudertshr.github.io/ADMIN/#accueil' },
+                { group: 'Administration & Réseau', name: 'Cours — Administration Linux', url: 'https://tudertshr.github.io/ADMIN-LINUX/' },
+                { group: 'Administration & Réseau', name: 'Cours — WAN', url: 'https://tudertshr.github.io/WAN/' },
+                { group: 'Administration & Réseau', name: 'Cours — AAA, authentification & Kerberos', url: 'https://tudertshr.github.io/AAA/#retenir' },
+                { group: 'Administration & Réseau', name: 'Guide — Serveurs Linux (LINUX-serv)', url: 'https://tudertshr.github.io/LINUX-serv/#top' },
+                { group: 'Administration & Réseau', name: 'HA — Cluster Linux', url: 'https://tudertshr.github.io/HA-CLUSTER--linux-/' },
 
-                { name: 'Cours — Vulnérabilités (théorie)', url: 'https://tudertshr.github.io/Vulnerabilites-theorie/#vulnerabilites' },
-                { name: 'Cours — Cours', url: 'https://tudertshr.github.io/cours/' },
-                { name: 'Cours — Suite sécurité', url: 'https://tudertshr.github.io/suite-securite/' },
-                { name: 'Cours — Exam', url: 'https://tudertshr.github.io/exam/' },
-                { name: 'Cours — Tendances', url: 'https://tudertshr.github.io/tendances/#introduction' },
+                // ── Supervision & Sécurité ──
+                { group: 'Supervision & Sécurité', name: 'SOC — Zabbix Mastery : Guide Complet (7 modules, 20 checkpoints)', url: 'https://tudertshr.github.io/ZABBIX/' },
+                { group: 'Supervision & Sécurité', name: 'Cours — Suite sécurité', url: 'https://tudertshr.github.io/suite-securite/' },
+                { group: 'Supervision & Sécurité', name: 'Cours — Vulnérabilités (théorie)', url: 'https://tudertshr.github.io/Vulnerabilites-theorie/#vulnerabilites' },
+                { group: 'Supervision & Sécurité', name: 'TP — Vulnérabilités', url: 'https://tudertshr.github.io/TP-vulnerabilites/' },
+                { group: 'Supervision & Sécurité', name: 'Résumé — Vulnérabilités', url: 'https://tudertshr.github.io/Vul-resume/' },
 
-                { name: 'Révision/Pratique — TP vulnérabilités', url: 'https://tudertshr.github.io/TP-vulnerabilites/' },
-                { name: 'Révision/Pratique — Vulnérabilités', url: 'https://tudertshr.github.io/Vul-resume/' },
-                { name: 'Révision/Pratique — LINUX-serv', url: 'https://tudertshr.github.io/LINUX-serv/#top' },
-                { name: 'Révision/Pratique — Script', url: 'https://tudertshr.github.io/script/' }
+                // ── Cours & Révision ──
+                { group: 'Cours & Révision', name: 'Cours — Programme de l’État', url: 'https://tudertshr.github.io/PROGRAMME-ETAT/' },
+                { group: 'Cours & Révision', name: 'Cours — Recueil de cours', url: 'https://tudertshr.github.io/cours/' },
+                { group: 'Cours & Révision', name: 'Cours — Tendances', url: 'https://tudertshr.github.io/tendances/#introduction' },
+                { group: 'Cours & Révision', name: 'Révision — Exam', url: 'https://tudertshr.github.io/exam/' },
+                { group: 'Cours & Révision', name: 'Outils — Scripts', url: 'https://tudertshr.github.io/script/' },
+
+                // ── Boutique ──
+                { group: 'Boutique', name: 'Boutique — BougieSite', url: 'https://boo-gie.github.io/web/' }
             ]
         },
         gallery: []
