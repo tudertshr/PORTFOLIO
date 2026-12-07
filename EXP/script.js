@@ -53,12 +53,12 @@ const experiencesData = {
         related_projects: [
             {
                 label: 'Installation OpenLDAP & phpLDAPadmin',
-                portfolio_id: 12,
+                portfolio_id: 9,
                 external_url: 'https://tudertshr.github.io/LINUX-serv/#LDHCP'
             },
             {
                 label: 'Supervision Zabbix 7.4',
-                portfolio_id: 14,
+                portfolio_id: 5,
                 external_url: 'https://tudertshr.github.io/ZABBIX/'
             }
         ],
@@ -130,15 +130,14 @@ const experiencesData = {
 
 
     // ────────────────────────────────────────────────────────────────────────
-    // STAGE 02 — Stage de fin d'études (PFE) — À VENIR
-    // Thème, entreprise, lieu et dates exactes : à compléter
+    // STAGE 02 — Stage de fin d'études (PFE) — Numilog, Bouira
     // ────────────────────────────────────────────────────────────────────────
     'stage-02': {
         id: 'stage-02',
         type: "Stage de fin d'études",
-        status: 'À venir',
+        status: 'En cours',
         icon: 'fas fa-graduation-cap',
-        card_tags: ['PFE', 'Mémoire', '6 mois'],
+        card_tags: ['PFE', 'Mémoire', 'SIEM', 'SOC', '6 mois'],
 
         // Couvertures : à décommenter quand les deux images existeront
         // cover: {
@@ -147,15 +146,15 @@ const experiencesData = {
         // },
 
         title: "Stage de fin d'études (PFE) avec mémoire",
-        company: 'Entreprise à définir',
-        location: 'Lieu à définir',
+        company: 'Numilog',
+        location: 'Bouira, Algérie',
 
-        period: 'Novembre — Mai / Juin',
+        period: 'Novembre 2026 — Mai / Juin 2027',
         duration: '6 mois',
         tutor: 'À compléter',
 
-        theme: 'À définir',
-        context: "Stage de fin d'études de six mois, avec rédaction d'un mémoire. Le contenu détaillé (contexte, missions, technologies) sera ajouté dès que le thème sera fixé.",
+        theme: 'Conception et mise en place d’une solution SIEM dans un SOC automatisé : cas Numilog',
+        context: "Stage de fin d'études de six mois au sein de Numilog (Bouira), avec rédaction d'un mémoire portant sur la conception et la mise en place d'une solution SIEM dans un SOC automatisé. Le contenu détaillé (missions, technologies, résultats) sera complété au fil de l'avancement du stage.",
 
         report_label: 'Mémoire de fin d\'études',
         report_note: 'Le mémoire sera disponible à la fin du stage.',
