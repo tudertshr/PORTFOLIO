@@ -1759,12 +1759,27 @@ function createModalContent(project) {
                         <i class="fas fa-globe" style="color:#3498db"></i>
                         <span>Sites web</span>
                     </div>
-                    <div class="sites-grid">
-                        ${project.links.sites.map(s => `
-                            <a href="${s.url}" target="_blank" rel="noopener" class="modal-link-btn site-link">
-                                <i class="fas fa-external-link-alt"></i> ${s.name}
-                            </a>
-                        `).join('')}
+                    <div class="sites-groups">
+                        ${(() => {
+                            // Regroupe les sites par « group » (ordre d'apparition conservé)
+                            const groups = {};
+                            project.links.sites.forEach(s => {
+                                const g = s.group || '';
+                                (groups[g] = groups[g] || []).push(s);
+                            });
+                            return Object.keys(groups).map(g => `
+                                <div class="sites-group">
+                                    ${g ? `<h4 class="sites-group-title">${g} <span class="sites-group-count">${groups[g].length}</span></h4>` : ''}
+                                    <div class="sites-grid">
+                                        ${groups[g].map(s => `
+                                            <a href="${s.url}" target="_blank" rel="noopener" class="modal-link-btn site-link">
+                                                <i class="fas fa-external-link-alt"></i> ${s.name}
+                                            </a>
+                                        `).join('')}
+                                    </div>
+                                </div>
+                            `).join('');
+                        })()}
                     </div>
                 </div>` : ''}
 
